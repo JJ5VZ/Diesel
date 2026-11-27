@@ -1,0 +1,13 @@
+name: Diesel (Originally GeyserEmotes)
+version: 0.1.0
+main: me.emotes.EmotePlugin
+api-version: '26.3'
+depend: [Geyser-Spigot]
+softdepend: [floodgate]
+commands:
+  diesel:
+    usage: /e <animation>
+    permission: gemote.use
+permissions:
+  gemote.use:
+    default: op

@@ -1,0 +1,83 @@
+model-prefix: "blueprint/player_display/"
+fallback: wave
+
+emotes: {}
+
+# -- [ FORMATTING ] --
+# PlaceHolder [ PUT NAME HERE ]:
+#    length: 70
+#    frames:
+#      0:
+#        right_arm: [0, 0, 0]
+#      8:
+#        right_arm: [0, 0, 90]
+#      16:
+#        right_arm: [0, 0, 100]
+#      24:
+#        right_arm: [0, 0, 180]
+#      32:
+#        right_arm: [0, 0, 50]
+#      40:
+#        right_arm: [0, 0, 0]
+
+# -- [ END ] --
+# the numbers above are RANDOM. if you dont know how to edit this FUCK OFF AND DONT TOUCH ANYTHING!
+
+animations:
+  wave:
+    length: 40
+    frames:
+      0:
+        right_arm: [0, 0, 0]
+      8:
+        right_arm: [0, 0, 160]
+      16:
+        right_arm: [0, 0, 125]
+      24:
+        right_arm: [0, 0, 160]
+      32:
+        right_arm: [0, 0, 125]
+      40:
+        right_arm: [0, 0, 0]
+  cheer:
+    length: 30
+    frames:
+      0:
+        right_arm: [0, 0, 0]
+        left_arm: [0, 0, 0]
+        root_pos: [0, 0, 0]
+      10:
+        right_arm: [170, 0, 15]
+        left_arm: [170, 0, -15]
+        root_pos: [0, 0.4, 0]
+      20:
+        right_arm: [170, 0, 15]
+        left_arm: [170, 0, -15]
+        root_pos: [0, 0, 0]
+      30:
+        right_arm: [0, 0, 0]
+        left_arm: [0, 0, 0]
+  bow:
+    length: 40
+    frames:
+      0:
+        torso: [0, 0, 0]
+        head: [0, 0, 0]
+      15:
+        torso: [-20, 0, 0]
+        head: [-35, 0, 0]
+      25:
+        torso: [-20, 0, 0]
+        head: [-35, 0, 0]
+      40:
+        torso: [0, 0, 0]
+        head: [0, 0, 0]
+
+rig:
+  head: [0, 1.4, 0]
+  torso: [0, 1.4, 0]
+  right_arm: [0.25, 1.4, 0]
+  left_arm: [-0.25, 1.4, 0]
+  right_leg: [0.125, 0.7, 0]
+  left_leg: [-0.125, 0.7, 0]
+  # oh my god this will be annoying to edit for you guys
